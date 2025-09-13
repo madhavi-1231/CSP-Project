@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Explore Page</title>
+  <style>
+    /* Reset default styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    /* Body and font */
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: white;
+      min-height: 100vh;
+    }
+  
+    /* Navbar */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: rgba(0, 0, 0, 0.8);
+      padding: 1rem 2rem;
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 10;
+    }
+
+    .logo {
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: #e6c200;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 1.5rem;
+    }
+
+    .nav-links a {
+      color: #fff;
+      text-decoration: none;
+      transition: 0.3s;
+      padding: 6px 10px;
+      border-radius: 5px;
+    }
+
+    .nav-links a:hover {
+      background-color: #e6c200;
+      color: black;
+    }
+
+    /* Page content */
+    main {
+      margin-top: 100px; /* space below fixed navbar */
+      padding: 20px;
+    }
+
+    .head {
+      text-align: center;
+      color: black;
+      margin-bottom: 30px;
+      font-size: 2rem;
+    }
+
+    /* Card container grid */
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .card {
+      background: #fff;
+      padding: 20px;
+      text-align: center;
+      border: 1px solid #ddd;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      width: 80px;
+      height: auto;
+      margin-bottom: 10px;
+    }
+
+    .card h3 {
+      margin: 10px 0;
+      color: #333;
+    }
+
+    .card a {
+      text-decoration: none;
+      color: #0073e6;
+      font-weight: bold;
+    }
+
+    .card a:hover {
+      color: #0073e6;
+      text-decoration:  underline;
+    }
+        .navbar .nav-links a:hover,
+  .navbar .nav-links a.active { background-color: #e6c200; }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">Student Support Hub</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resources.html"class=active>Resources</a></li>
+        <li><a href="youtube.html">YouTube</a></li>
+        <li><a href="internship.html">Internship</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Section -->
+  <main>
+    <h1 class="head">Course Links</h1>
+
+    <div class="container">
+      <!-- NPTEL -->
+      <div class="card">
+        <img src="https://sbitmbetul.edu.in/wp-content/uploads/2020/05/nptel-logo-copy.png" alt="NPTEL Logo">
+        <h3>NPTEL</h3>
+        <a href="https://nptel.ac.in/" target="_blank">Visit NPTEL</a>
+      </div>
+
+      <!-- Coursera -->
+      <div class="card">
+        <img src="https://tse2.mm.bing.net/th/id/OIP.XlByxX6py1kvZnCcyPUd0AHaGL?w=1200&h=1000&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Coursera Logo">
+        <h3>Coursera</h3>
+        <a href="https://www.coursera.org/courses?query=free" target="_blank">Visit Coursera</a>
+      </div>
+
+      <!-- MIT OCW -->
+      <div class="card">
+        <img src="https://alum.mit.edu/sites/default/files/styles/visual_story_group_large/public/images/mitocw_1024x768.jpg?h=ddb1ad0c&itok=dsEm_FTg" alt="MIT OCW Logo">
+        <h3>MIT OpenCourseWare</h3>
+        <a href="https://ocw.mit.edu/" target="_blank">Visit MIT OCW</a>
+      </div>
+
+      <!-- edX -->
+      <div class="card">
+        <img src="https://logos-world.net/wp-content/uploads/2024/08/edX-Logo.jpg" alt="edX Logo">
+        <h3>edX</h3>
+        <a href="https://www.edx.org/course" target="_blank">Visit edX</a>
+      </div>
+
+      <!-- Khan Academy -->
+      <div class="card">
+        <img src="images/free-things.jpeg" alt="Khan Academy Logo">
+        <h3>Khan Academy</h3>
+<a href="https://www.khanacademy.org/" target="_blank">Visit Khan Academy</a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

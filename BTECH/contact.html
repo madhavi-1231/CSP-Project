@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Student Support Hub - Contact</title>
+  <style>
+    /* Reset default styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    /* Body and font */
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #fff;
+      transition: background-color 0.6s ease;
+      background-color: #2c3e50; /* default background */
+      min-height: 100vh;
+    }
+
+    /* Navbar styles */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: rgba(0, 0, 0, 0.6);
+      padding: 1rem 2rem;
+      position: fixed;
+      width: 100%;
+      z-index: 10;
+    }
+
+    .logo {
+      font-size: 1.5rem;
+      font-weight: bold;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 1.5rem;
+    }
+
+    .nav-links a {
+      color: #fff;
+      text-decoration: none;
+      padding: 0.3rem 0.6rem;
+      border-radius: 4px;
+      transition: background-color 0.3s, color 0.3s;
+      cursor: pointer;
+    }
+
+    
+
+    /* Active link styles */
+    .nav-links a.active {
+      background-color: #ffd700;
+      color: #000;
+    }
+
+    /* Push content below fixed navbar */
+    main {
+      padding-top: 80px;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding-left: 20px;
+      padding-right: 20px;
+    }
+
+    /* Contact Section */
+    .contact-section {
+      display: flex;
+      gap: 2rem;
+      align-items: center;
+      margin-top: 40px;
+      flex-wrap: wrap;
+    }
+
+    /* Left side image */
+    .contact-image {
+      flex: 1 1 300px;
+    }
+
+    .contact-image img {
+      max-width: 100%;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.6);
+    }
+
+    /* Right side form */
+    .contact-form {
+      flex: 1 1 400px;
+      background-color: rgba(0,0,0,0.6);
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.6);
+    }
+
+    .contact-form h2 {
+      margin-bottom: 1.5rem;
+      color: #ffd700;
+      font-weight: 700;
+    }
+
+    .contact-form label {
+      display: block;
+      margin-bottom: 0.3rem;
+      font-weight: 600;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 0.7rem;
+      margin-bottom: 1.2rem;
+      border-radius: 5px;
+      border: none;
+      font-size: 1rem;
+    }
+
+    .contact-form textarea {
+      resize: vertical;
+      min-height: 100px;
+    }
+
+    .contact-form button {
+      background-color: #ffd700;
+      color: #000;
+      font-weight: bold;
+      padding: 0.8rem 1.5rem;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    .contact-form button:hover {
+      background-color: #e6c200;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .contact-section {
+        flex-direction: column;
+      }
+      .contact-form, .contact-image {
+        flex: 1 1 100%;
+      }
+    }
+    .nav-links a:hover {
+    background-color: #e6c200;
+   padding:5px 5px 5px 5px;
+   color:black;
+   border-radius: 5px;
+}
+img{
+    color: #e6c200;
+    background-color: white;
+}
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">Student Support Hub</div>
+      <ul class="nav-links">
+        <li><a href="index.html" data-bg="#2c3e50" >Home</a></li>
+        <li><a href="resources.html" data-bg="#16a085">Resources</a></li>
+        <li><a href="internship.html" data-bg="#8e44ad">Internships</a></li>
+        <li><a href="#mentorship" data-bg="#d35400">Mentorship</a></li>
+        <li><a href="#contact" data-bg="#27ae60">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="contact" class="contact-section">
+      <div class="contact-image">
+        <img src="images\contact-us-1186524_1280-removebg-preview.png" alt="Contact Us Banner" />
+      </div>
+      <div class="contact-form">
+        <h2>Contact Us</h2>
+        <form>
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your full name" required />
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required />
+
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone" placeholder="+1 234 567 890" />
+
+          <label for="query">Enter Your Query</label>
+          <textarea id="query" name="query" placeholder="Write your message here..." required></textarea>
+
+          <button type="submit">Submit</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  
+</body>
+</html>

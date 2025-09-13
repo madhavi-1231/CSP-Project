@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Courses Cards</title>
+  <style>
+    /* Basic Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f5f5f5;
+    }
+
+    /* Navbar Styles */
+    .navbar {
+    background-color: rgba(0, 0, 0, 0.8);
+      display: flex;
+      justify-content: space-between; /* logo left, links right */
+      align-items: center;
+      padding: 10px 20px;
+      color: white;
+      flex-wrap: wrap;
+      height:60px;
+    }
+
+    .navbar .logo {
+      font-size: 1.5rem;
+      font-weight: bold;
+    }
+
+    .navbar a {
+      color: white;
+      text-decoration: none;
+      padding: 10px 15px;
+      margin-left: 10px;
+      border-radius: 5px;
+      transition: background-color 0.3s;
+    }
+
+    .navbar a:hover {
+      background-color: #e6c200;
+      color:black;
+    }
+
+    /* .navbar a.active {
+      background-color:;
+      font-weight: bold;
+    } */
+
+    /* Heading below navbar */
+    h1 {
+      text-align: center;
+      margin: 30px 0 20px 0;
+      color: #333;
+      font-size: 2rem;
+    }
+
+    /* Cards Container */
+    .cards-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    /* Card Styles */
+    .card {
+      background-color: #fff;
+      border-radius: 15px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      width: 250px;
+      margin: 15px;
+      padding: 20px;
+      text-align: center;
+      transition: transform 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    }
+
+    .card h2 {
+      color: #333;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      color: #666;
+      font-size: 14px;
+      margin-bottom: 15px;
+    }
+
+    .card a {
+      text-decoration: none;
+      background-color: #007BFF;
+      color: #fff;
+      padding: 10px 15px;
+      border-radius: 8px;
+      transition: background-color 0.2s;
+    }
+
+    .card a:hover {
+      background-color: #0056b3;
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      .card {
+        width: 90%;
+      }
+      .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .navbar a {
+        margin: 5px 0;
+      }
+    }
+    .navbar .nav-links a:hover,
+  .navbar .nav-links a.active { background-color: #e6c200; }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <div class="logo" style="color: #e6c200;">Student Support Hub</div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="resources.html">Resources</a>
+      <!-- <a href="youtube.html" class="active">YouTube</a> -->
+       <!-- <a href="youtube.html" class="active" style="background-color:#e6c200;; color:black;">YouTube</a> -->
+    <a href="YouTube.html" class="active">You Tube</a>
+
+      <a href="internship.html">internship</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+
+  <!-- Heading -->
+  <h1>YouTube Links</h1>
+
+  <!-- Cards Container -->
+  <div class="cards-container">
+
+    <div class="card">
+      <h2>Python</h2>
+      <p>Learn Python programming from basics to advanced for automation, data analysis, and more.</p>
+      <a href="https://www.youtube.com/watch?v=K5KVEU3aaeQ" target="_blank">Learn Now</a>
+    </div>
+
+    <div class="card">
+      <h2>DSA</h2>
+      <p>Master Data Structures & Algorithms to ace coding interviews and problem-solving.</p>
+      <a href="https://www.youtube.com/watch?v=0bHoB32fuj0&list=PLgUwDviBIf0oF6QL8m22w1hIDC1vJ_BHz" target="_blank">Learn Now</a>
+    </div>
+
+    <div class="card">
+      <h2>Web Development</h2>
+      <p>Build responsive websites with HTML, CSS, and JavaScript from scratch.</p>
+      <a href="https://www.youtube.com/watch?v=l1EssrLxt7E&list=PLfqMhTWNBTe3H6c9OGXb5_6wcc1Mca52n" target="_blank">Learn Now</a>
+    </div>
+
+    <div class="card">
+      <h2>Java</h2>
+      <p>Learn Java programming for object-oriented programming, software, and app development.</p>
+      <a href="https://www.youtube.com/watch?v=grEKMHGYyns" target="_blank">Learn Now</a>
+    </div>
+
+    <div class="card">
+      <h2>Aptitude and Reasoning</h2>
+      <p>Improve logical reasoning, quantitative aptitude, and problem-solving skills for placements.</p>
+      <a href="https://www.youtube.com/watch?v=YZ8LP1CKEEI&list=PLY3DFj1jjj0Ud1H-03XvgURG5vcwlaaLV" target="_blank">Learn Now</a>
+    </div>
+
+    <div class="card">
+      <h2>C Programming</h2>
+      <p>Learn C programming from basics to advanced concepts, including loops, arrays, functions, and pointers. Essential for coding interviews and placements.</p>
+      <a href="https://www.youtube.com/watch?v=irqbmMNs2Bo" target="_blank">Learn Now</a>
+    </div>
+
+  </div>
+
+</body>
+</html>

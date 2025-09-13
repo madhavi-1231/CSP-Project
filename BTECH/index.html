@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Student Support Hub</title>
+    <style>
+        /* Reset default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body and font */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #fff;
+}
+
+/* Navbar styles */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 1rem 2rem;
+    position: fixed;
+    width: 100%;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    background-color: #e6c200;
+   padding:5px 5px 5px 5px;
+   color:black;
+   border-radius: 5px;
+}
+
+/* Hero section with background image */
+.hero {
+    background-image: url('images/cute-girl-works-laptop-hipster-cafe.jpg');
+
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 2rem;
+    position: relative;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.5); /* dark overlay */
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 600px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+.btn {
+    padding: 0.8rem 1.5rem;
+    background-color: #ffd700;
+    color: #000;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: #e6c200;
+}
+        /* .navbar .nav-links a:hover,
+  .navbar .nav-links a.active { background-color: #e6c200; } */
+
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo"style='color:#e6c200;'>Student Support Hub</div>
+            <ul class="nav-links">
+                <li><a href="index.html"  class="active">Home</a></li>
+                <li><a href="resources.html" data-bg="#16a085">Resources</a></li>
+                <li><a href="internship.html" data-bg="#8e44ad">Internships</a></li>
+                <li><a href="#mentorship" data-bg="#d35400">Mentorship</a></li>
+                <li><a href="contact.html" data-bg="#27ae60">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Empowering Low-Income Students</h1>
+            <p>Access free resources, mentorship, and scholarships to help shape your future.</p>
+            <a href="" class="btn">Explore Resources</a>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
